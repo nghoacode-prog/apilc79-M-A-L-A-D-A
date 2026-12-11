@@ -1,8 +1,3 @@
-title: "app5_v38.py — AURORA engine (viết mới 100%)"
-type: "code"
-language: "python"
----
-
 """
 ════════════════════════════════════════════════════════════════════════════════
 • v38: XOÁ SẠCH toàn bộ engine cũ (StableCore v23, NEO/BOCPD, DCP, cầu 2 tầng,
